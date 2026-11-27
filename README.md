@@ -9,6 +9,7 @@
 ## Скачать
 
 - [HARMA-RU-v1.0.zip](https://github.com/neoru-droid/harma-ru/releases/download/v1.0.0/HARMA-RU-v1.0.zip) - единый архив для Windows и Steam Deck / Linux (`HARMA-RU-Setup.exe` + `install-steamdeck.sh`).
+- [Руководство в Steam со скриншотами](https://steamcommunity.com/sharedfiles/filedetails/?id=3846639642)
 
 ## Установка
 
