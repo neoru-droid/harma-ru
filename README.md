@@ -51,8 +51,6 @@ chmod +x install-steamdeck.sh
 
 - `v1.0.0` - первый релиз под `v0.7.2.9` (сборка `26966361`): 7 825 переведённых строк, шрифт `Alegreya HL` и 52 пиксельных спрайта кнопок главного меню.
 
-Другие переводы автора: [все руководства в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)
-
 ## Другие бесплатные русификаторы
 
 - [Am I Nima](https://github.com/neoru-droid/am-i-nima-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3847378430)
@@ -63,4 +61,3 @@ chmod +x install-steamdeck.sh
 - [Frontier Tale](https://github.com/neoru-droid/frontier-tale-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840837132)
 - [Zombies Aren't Real](https://github.com/neoru-droid/zombies-arent-real-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840725363)
 - [We March as One](https://github.com/neoru-droid/we-march-as-one-ru) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059)
-- [Все руководства автора в Steam](https://steamcommunity.com/id/cd-_-TiXo/myworkshopfiles/?section=guides)
