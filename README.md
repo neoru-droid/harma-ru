@@ -8,15 +8,15 @@
 
 ## Скачать
 
-**[Скачать русификатор v1.0 (ZIP)](https://github.com/neoru-droid/harma-ru/releases/download/v1.0.0/HARMA-RU-v1.0.zip)** · [Все версии](https://github.com/neoru-droid/harma-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3846639642)
+**[Скачать русификатор v1.1 (0 .exe, ZIP)](https://github.com/neoru-droid/harma-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/5cb0025403bb0fb1254abf47adf69a01a6c7c941da965e8cc986d14582983233) · [Все версии](https://github.com/neoru-droid/harma-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3846639642)
 
-Единый архив для Windows и Steam Deck / Linux (`HARMA-RU-Setup.exe` + `install-steamdeck.sh`).
+Единый архив для Windows и Steam Deck / Linux без `.exe` (`HARMA-RU-Install.bat` + `install-steamdeck.sh`).
 
 ## Установка
 
-### Windows
-1. Закройте игру и распакуйте `HARMA-RU-v1.0.zip` в любую папку.
-2. Запустите `HARMA-RU-Setup.exe`, проверьте путь к папке Steam `HARMA` и нажмите **«Установить русификатор»**.
+### Windows (0 .exe)
+1. Закройте игру и распакуйте `HARMA-RU-v1.1.zip` целиком в любую папку.
+2. Запустите `HARMA-RU-Install.bat`, проверьте путь к папке Steam `HARMA` и нажмите **«Установить русификатор»**.
 3. Для возврата оригинала откройте установщик снова и нажмите **«Вернуть оригинал»**.
 
 ### Steam Deck / Linux
